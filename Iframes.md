@@ -46,3 +46,13 @@ https://www.kayak-polo.info/kpmatchs.php?lang=en&Saison=2014&Group=CM&Css=sainto
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
 * Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)
 * filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
+
+__Stats (scorers)__
+
+https://www.kayak-polo.info/frame_stats.php?lang=en&Saison=2014&Group=CM&Css=sainto&filtreJour=2014-09-25
+* (more responsive)
+* lang=  fr | en
+* Saison=  competition year
+* Group= CM (World championships) | CE (European championships) ...
+* Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
+* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)

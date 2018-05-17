@@ -14,7 +14,7 @@ https://www.kayak-polo.info/frame_phases.php?lang=en&Saison=2014&Group=CM&Compet
 * Saison=  competition year
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...)
 
 __Ranking URL__
 
@@ -23,7 +23,7 @@ https://www.kayak-polo.info/frame_classement.php?lang=en&Saison=2014&Group=CM&Co
 * Saison=  competition year
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...) OPTIONAL
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 
 __Game list URL__
 
@@ -32,7 +32,7 @@ https://www.kayak-polo.info/frame_matchs.php?lang=en&Saison=2014&Group=CM&Css=th
 * Saison=  competition year
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...) OPTIONAL
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * arbitres= 0 | 1 (Referees)
 * filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
 
@@ -44,25 +44,25 @@ https://www.kayak-polo.info/kpmatchs.php?lang=en&Saison=2014&Group=CM&Css=sainto
 * Saison=  competition year
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
 
 __Stats (scorers)__
 
-https://www.kayak-polo.info/frame_stats.php?lang=en&Saison=2014&Group=CM&Css=sainto&filtreJour=2014-09-25
-* (more responsive)
+https://www.kayak-polo.info/frame_stats.php?lang=en&Saison=2017&Group=CE&Compet=CEH21&Css=welland2018
 * lang=  fr | en
 * Saison=  competition year
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...)
 
 __Pitches (game list)__
 
 https://www.kayak-polo.info/frame_terrains.php?lang=en&Saison=2014&Group=CM&Css=sainto&filtreJour=2014-09-25
 * lang=  fr | en
 * Saison=  competition year
-* Event= event id
+* Event= event id OPTIONAL
 * Group= CM (World championships) | CE (European championships) ...
-* Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
-* Css= Specific style sheet (thury2014 | sainto | simply | usnational ...)
+* Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
+* filtreJour= date filter (format : YYYY-MM-DD) OPTIONAL
+* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL

@@ -35,6 +35,7 @@ https://www.kayak-polo.info/frame_matchs.php?lang=en&Saison=2014&Group=CM&Css=th
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * arbitres= 0 | 1 (Referees)
 * filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
+* maximum 17 games x 4 pitches
 
 __Game list URL (2)__
 

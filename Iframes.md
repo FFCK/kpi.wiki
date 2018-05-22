@@ -47,6 +47,7 @@ https://www.kayak-polo.info/kpmatchs.php?lang=en&Saison=2014&Group=CM&Css=sainto
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
+* next= next (only next games) OPTIONNAL
 
 __Stats (scorers)__
 

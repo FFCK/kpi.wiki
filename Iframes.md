@@ -15,6 +15,7 @@ https://www.kayak-polo.info/frame_phases.php?lang=en&Saison=2014&Group=CM&Compet
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...)
+* navCompet= 1 (links to other group's categories) OPTIONAL 
 
 __Ranking URL__
 

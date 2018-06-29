@@ -15,7 +15,7 @@ https://www.kayak-polo.info/frame_phases.php?lang=en&Saison=2014&Group=CM&Compet
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...)
-* navCompet= 1 (links to other group's categories) OPTIONAL 
+* navGroup= 1 (links to other group's categories and other pages) OPTIONAL 
 
 __Ranking URL__
 
@@ -25,7 +25,7 @@ https://www.kayak-polo.info/frame_classement.php?lang=en&Saison=2014&Group=CM&Co
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
-* navCompet= 1 (links to other group's categories) OPTIONAL 
+* navGroup= 1 (links to other group's categories and other pages) OPTIONAL 
 
 __Game list URL__
 
@@ -59,6 +59,7 @@ https://www.kayak-polo.info/frame_stats.php?lang=en&Saison=2017&Group=CE&Compet=
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...)
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...)
+* navGroup= 1 (links to other group's categories and other pages) OPTIONAL 
 
 __Pitches (game list)__
 

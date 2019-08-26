@@ -79,20 +79,6 @@ https://www.kayak-polo.info/frame_stats.php?lang=en&event=0&Saison=2017&Group=CE
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * navGroup= 1 (links to other group's categories and other pages) OPTIONAL 
 
-__Game list URL (2)__
-
-https://www.kayak-polo.info/kpmatchs.php?lang=en&Saison=2014&Group=CM&Css=sainto&filtreJour=2014-09-25
-* (more responsive)
-* lang=  fr | en
-* Saison=  competition year
-* Group= CM (World championships) | CE (European championships) ...
-* Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
-* Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
-* filtreJour= date filter (i.e: 2014-09-25) OPTIONAL
-* next= next (only next games) OPTIONNAL
-
-
-
 __Pitches (game list)__
 
 https://www.kayak-polo.info/frame_terrains.php?lang=en&Saison=2014&Group=CM&Css=sainto&filtreJour=2014-09-25

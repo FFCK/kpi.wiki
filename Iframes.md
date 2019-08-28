@@ -87,7 +87,7 @@ https://www.kayak-polo.info/frame_terrains.php?lang=en&event=0&Saison=2014&Group
 * event= event id OPTIONAL
 * Group= CM (World championships) | CE (European championships) ...
 * Compet= Category (CMH | CMF | CMH21 | CMF21 | CEH | CEF | CEH21 | CEF21 ...) OPTIONAL
-* terrains= 1,2,3,4 (pitches to display)
+* terrains= 1,2,3,4 (pitches to display, if empty = all)
 * filtreJour= date filter (format : YYYY-MM-DD) OPTIONAL
 * Css= Specific stylesheet (thury2014 | sainto | simply | usnational | welland2018 ...) OPTIONAL
 * navGroup= 1 (links to other group's categories and other pages) OPTIONAL 
